@@ -1,0 +1,1017 @@
+
+/* =========================================================
+   FERDINAND BLUMENTRITT
+   Friendship Across Borders
+========================================================= */
+
+:root {
+    --bl-paper: #ead4a5;
+    --bl-paper-light: #f4e5bd;
+    --bl-brown: #332012;
+    --bl-brown-soft: #5b3b21;
+    --bl-gold: #c99a4b;
+    --bl-gold-light: #e1bd72;
+    --bl-cream: #f7edcf;
+    --bl-ink: #292018;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--bl-paper-light);
+    color: var(--bl-ink);
+    font-family: "Montserrat", sans-serif;
+}
+
+
+/* HERO */
+
+.blumentritt-hero {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 120px 20px 95px;
+
+    background:
+        radial-gradient(circle at 20% 20%,
+            rgba(255, 245, 211, .7), transparent 32%),
+        radial-gradient(circle at 80% 75%,
+            rgba(77, 43, 13, .25), transparent 40%),
+        linear-gradient(135deg, #e8ce98, #b8894d);
+}
+
+.blumentritt-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: .2;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 4px,
+        rgba(62, 38, 16, .08) 5px
+    );
+}
+
+.blumentritt-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(
+        ellipse at center,
+        transparent 25%,
+        rgba(48, 27, 9, .1) 55%,
+        rgba(28, 15, 5, .4) 100%
+    );
+}
+
+.blumentritt-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.blumentritt-eyebrow {
+    color: var(--bl-cream);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.blumentritt-hero h1 {
+    margin: 30px 0 25px;
+    color: #fff5d8;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 9vw, 105px);
+    font-weight: 600;
+    line-height: .98;
+    letter-spacing: -3px;
+    text-shadow: 0 7px 18px rgba(47, 25, 8, .3);
+}
+
+.blumentritt-hero h1 em {
+    display: block;
+    color: var(--bl-brown);
+    font-weight: 500;
+}
+
+.blumentritt-hero-divider {
+    width: 85px;
+    height: 2px;
+    margin: 30px auto;
+    background: var(--bl-gold-light);
+}
+
+.blumentritt-hero-content > p {
+    max-width: 680px;
+    margin: 0 auto 30px;
+    color: rgba(255, 247, 222, .95);
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    line-height: 1.85;
+}
+
+.blumentritt-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.blumentritt-scroll-link:hover {
+    color: var(--bl-gold-light);
+    transform: translateY(3px);
+}
+
+.blumentritt-hero-note {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    color: rgba(255, 245, 220, .75);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* INTRODUCTION */
+
+.blumentritt-intro {
+    padding: 105px 0;
+    background: var(--bl-paper-light);
+}
+
+.blumentritt-intro-grid {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 60px;
+    max-width: 1080px;
+    margin: auto;
+}
+
+.blumentritt-intro-number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    border-right: 1px solid rgba(98, 64, 26, .25);
+}
+
+.blumentritt-intro-number span {
+    color: var(--bl-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 65px;
+    font-style: italic;
+    line-height: 1;
+}
+
+.blumentritt-intro-number small {
+    margin-top: 15px;
+    color: #80603a;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.blumentritt-section-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #956b35;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.blumentritt-intro-content h2,
+.blumentritt-heading h2,
+.blumentritt-chapter-heading h2,
+.blumentritt-books-paper h2,
+.blumentritt-final-paper h2,
+.blumentritt-ending-section h2 {
+    margin: 0 0 22px;
+    color: var(--bl-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.1;
+}
+
+.blumentritt-intro-content h2 em,
+.blumentritt-heading h2 em,
+.blumentritt-chapter-heading h2 em,
+.blumentritt-books-paper h2 em,
+.blumentritt-final-paper h2 em,
+.blumentritt-ending-section h2 em {
+    color: var(--bl-brown-soft);
+    font-weight: 500;
+}
+
+.blumentritt-intro-content p,
+.blumentritt-profile-content p,
+.blumentritt-letter-paper p,
+.blumentritt-meeting-card p,
+.blumentritt-books-paper p,
+.blumentritt-ending-section p {
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* GENERAL HEADINGS */
+
+.blumentritt-heading,
+.blumentritt-chapter-heading {
+    max-width: 850px;
+    margin: 0 auto 60px;
+}
+
+.blumentritt-heading.centered {
+    text-align: center;
+}
+
+.blumentritt-heading p,
+.blumentritt-chapter-heading p {
+    max-width: 730px;
+    margin: 0 auto;
+    color: #755938;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+
+/* PROFILE */
+
+.blumentritt-profile-section {
+    padding: 105px 0;
+    background: #dfc18a;
+}
+
+.blumentritt-profile-card {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 35px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px;
+    background: var(--bl-paper-light);
+    border: 1px solid rgba(100, 65, 25, .23);
+    box-shadow: 0 15px 35px rgba(65, 38, 13, .1);
+}
+
+.blumentritt-profile-symbol {
+    display: grid;
+    place-items: center;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: var(--bl-gold);
+    color: var(--bl-cream);
+    font-size: 40px;
+}
+
+.blumentritt-location {
+    display: block;
+    color: #956b35;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.blumentritt-profile-content h3,
+.blumentritt-letter-paper h3,
+.blumentritt-meeting-card h3 {
+    margin: 12px 0 20px;
+    color: var(--bl-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+}
+
+.blumentritt-fact-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(100, 65, 25, .2);
+}
+
+.blumentritt-fact-row strong,
+.blumentritt-fact-row small {
+    display: block;
+}
+
+.blumentritt-fact-row strong {
+    color: var(--bl-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+}
+
+.blumentritt-fact-row small {
+    margin-top: 6px;
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* FIRST LETTER */
+
+.blumentritt-first-letter-section {
+    padding: 110px 0;
+    background: var(--bl-paper-light);
+}
+
+.blumentritt-letter-layout {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 35px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.blumentritt-letter-date {
+    padding-top: 25px;
+    text-align: center;
+}
+
+.blumentritt-letter-date span {
+    display: block;
+    color: var(--bl-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 50px;
+    font-style: italic;
+}
+
+.blumentritt-letter-date small {
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.blumentritt-letter-paper {
+    padding: 42px;
+    background: #ead4a5;
+    border: 1px solid rgba(100, 65, 25, .2);
+    box-shadow: 0 15px 35px rgba(65, 38, 13, .1);
+}
+
+.blumentritt-letter-paper h3 {
+    margin-bottom: 20px;
+}
+
+.blumentritt-letter-note,
+.blumentritt-meeting-note,
+.blumentritt-book-record {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding: 17px;
+    background: rgba(196, 151, 78, .13);
+    border: 1px solid rgba(96, 61, 23, .22);
+}
+
+.blumentritt-letter-note > i,
+.blumentritt-meeting-note > i,
+.blumentritt-book-record > i {
+    flex: 0 0 auto;
+    color: var(--bl-gold);
+    font-size: 25px;
+}
+
+.blumentritt-letter-note strong,
+.blumentritt-letter-note span,
+.blumentritt-book-record strong,
+.blumentritt-book-record span {
+    display: block;
+}
+
+.blumentritt-letter-note strong,
+.blumentritt-book-record strong {
+    color: var(--bl-brown);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.blumentritt-letter-note span,
+.blumentritt-book-record span {
+    margin-top: 6px;
+    color: #765a38;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* FIRST MEETING */
+
+.blumentritt-meeting-section {
+    padding: 110px 0;
+    background: #dfc18a;
+}
+
+.blumentritt-meeting-card {
+    max-width: 950px;
+    margin: auto;
+    padding: 55px 60px;
+    background: var(--bl-paper-light);
+    border: 1px solid rgba(100, 65, 25, .22);
+    box-shadow: 0 18px 40px rgba(65, 38, 13, .12);
+}
+
+.blumentritt-meeting-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 25px;
+    border-radius: 50%;
+    background: var(--bl-gold);
+    color: var(--bl-cream);
+    font-size: 25px;
+}
+
+.blumentritt-meeting-card h3 {
+    margin-bottom: 22px;
+}
+
+.blumentritt-meeting-note {
+    color: #765a38;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* SCHOLARSHIP */
+
+.blumentritt-scholarship-section {
+    padding: 110px 0;
+    background: var(--bl-paper-light);
+}
+
+.blumentritt-scholarship-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.blumentritt-scholar-card {
+    padding: 35px 28px;
+    background: #ead4a5;
+    border: 1px solid rgba(100, 65, 25, .2);
+    transition: .3s ease;
+}
+
+.blumentritt-scholar-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(65, 38, 13, .12);
+}
+
+.blumentritt-scholar-card > i {
+    display: block;
+    margin-bottom: 25px;
+    color: var(--bl-gold);
+    font-size: 32px;
+}
+
+.blumentritt-scholar-card h3 {
+    margin-bottom: 15px;
+    color: var(--bl-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+}
+
+.blumentritt-scholar-card p {
+    margin: 0;
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+/* MORGA BOOK */
+
+.blumentritt-books-section {
+    padding: 105px 0;
+    background: #342114;
+}
+
+.blumentritt-books-paper {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+    padding: 65px;
+    background: #e9d2a0;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .25);
+}
+
+.blumentritt-books-paper::before,
+.blumentritt-final-paper::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(90, 55, 20, .25);
+    pointer-events: none;
+}
+
+.blumentritt-books-paper h2 {
+    position: relative;
+    max-width: 720px;
+}
+
+.blumentritt-books-paper p {
+    position: relative;
+    max-width: 780px;
+}
+
+.blumentritt-book-record {
+    position: relative;
+}
+
+
+/* TIMELINE */
+
+.blumentritt-timeline-section {
+    padding: 110px 0;
+    background: #dfc18a;
+}
+
+.blumentritt-timeline {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+}
+
+.blumentritt-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 125px;
+    width: 1px;
+    background: rgba(154, 111, 49, .45);
+}
+
+.blumentritt-timeline-entry {
+    position: relative;
+    display: grid;
+    grid-template-columns: 105px 40px minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 38px;
+}
+
+.blumentritt-timeline-entry:last-child {
+    margin-bottom: 0;
+}
+
+.blumentritt-timeline-date {
+    padding-top: 22px;
+    text-align: right;
+}
+
+.blumentritt-timeline-date span {
+    display: block;
+    color: var(--bl-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    font-style: italic;
+}
+
+.blumentritt-timeline-date small {
+    display: block;
+    margin-top: 7px;
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.blumentritt-timeline-dot {
+    position: relative;
+    z-index: 2;
+    width: 13px;
+    height: 13px;
+    margin: 30px auto 0;
+    border: 3px solid #dfc18a;
+    border-radius: 50%;
+    background: var(--bl-gold);
+    box-shadow: 0 0 0 1px var(--bl-gold);
+}
+
+.blumentritt-timeline-card {
+    padding: 30px 35px;
+    background: var(--bl-paper-light);
+    border: 1px solid rgba(100, 65, 25, .18);
+    box-shadow: 0 12px 30px rgba(65, 38, 13, .08);
+    transition: .3s ease;
+}
+
+.blumentritt-timeline-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 17px 32px rgba(65, 38, 13, .13);
+}
+
+.blumentritt-timeline-card h3 {
+    margin: 11px 0 13px;
+    color: var(--bl-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+}
+
+.blumentritt-timeline-card p {
+    margin: 0;
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+
+/* FINAL LETTER */
+
+.blumentritt-final-section {
+    padding: 110px 0;
+    background: #342114;
+}
+
+.blumentritt-final-paper {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+    padding: 65px 70px;
+    background: #e9d2a0;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .25);
+    text-align: center;
+}
+
+.blumentritt-final-paper h2 {
+    position: relative;
+    margin-top: 12px;
+}
+
+.blumentritt-final-intro {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.blumentritt-final-paper blockquote {
+    position: relative;
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--bl-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-style: italic;
+    line-height: 1.9;
+}
+
+.blumentritt-final-note {
+    position: relative;
+    margin: 25px 0 0;
+    color: #80603a;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.blumentritt-final-signature {
+    position: relative;
+    margin-top: 28px;
+    color: #8f642e;
+    font-family: "Special Elite", cursive;
+    font-size: 17px;
+}
+
+
+/* ENDING */
+
+.blumentritt-ending-section {
+    padding: 105px 0;
+    background: var(--bl-paper-light);
+    text-align: center;
+}
+
+.blumentritt-ending-section p {
+    max-width: 850px;
+    margin: 0 auto 16px;
+    text-align: left;
+}
+
+
+/* BACK TO TRAVELS */
+
+.blumentritt-back-section {
+    padding: 35px 0;
+    background: #2c1b10;
+    text-align: center;
+}
+
+.blumentritt-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--bl-gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.blumentritt-back-link:hover {
+    color: var(--bl-cream);
+    transform: translateX(-4px);
+}
+
+
+/* FOOTER */
+
+.blumentritt-footer {
+    padding: 24px 0;
+    background: #21140c;
+    text-align: center;
+}
+
+.blumentritt-footer p {
+    margin: 0 0 7px;
+    color: rgba(247, 237, 207, .55);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.blumentritt-footer a {
+    color: rgba(225, 189, 114, .8);
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.blumentritt-footer a:hover {
+    color: var(--bl-gold-light);
+}
+
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .blumentritt-intro-grid {
+        grid-template-columns: 140px minmax(0, 1fr);
+        gap: 35px;
+    }
+
+    .blumentritt-profile-card {
+        grid-template-columns: 95px minmax(0, 1fr);
+        gap: 25px;
+        padding: 35px;
+    }
+
+    .blumentritt-profile-symbol {
+        width: 80px;
+        height: 80px;
+        font-size: 32px;
+    }
+
+    .blumentritt-scholarship-grid {
+        gap: 14px;
+    }
+
+    .blumentritt-scholar-card {
+        padding: 28px 20px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .blumentritt-hero {
+        min-height: 570px;
+        padding: 100px 18px 85px;
+    }
+
+    .blumentritt-hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .blumentritt-eyebrow {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .blumentritt-hero-content > p {
+        font-size: 16px;
+    }
+
+    .blumentritt-hero-note {
+        right: 0;
+        left: 0;
+        text-align: center;
+        font-size: 7px;
+    }
+
+    .blumentritt-intro,
+    .blumentritt-profile-section,
+    .blumentritt-first-letter-section,
+    .blumentritt-meeting-section,
+    .blumentritt-scholarship-section,
+    .blumentritt-books-section,
+    .blumentritt-timeline-section,
+    .blumentritt-final-section,
+    .blumentritt-ending-section {
+        padding: 75px 0;
+    }
+
+    .blumentritt-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .blumentritt-intro-number {
+        align-items: flex-start;
+        padding-bottom: 18px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(98, 64, 26, .25);
+    }
+
+    .blumentritt-intro-number span {
+        font-size: 52px;
+    }
+
+    .blumentritt-heading,
+    .blumentritt-chapter-heading {
+        margin-bottom: 40px;
+    }
+
+    .blumentritt-profile-card {
+        grid-template-columns: 1fr;
+        padding: 28px 24px;
+    }
+
+    .blumentritt-profile-symbol {
+        width: 65px;
+        height: 65px;
+        font-size: 26px;
+    }
+
+    .blumentritt-profile-content h3 {
+        font-size: 29px;
+    }
+
+    .blumentritt-fact-row {
+        gap: 10px;
+    }
+
+    .blumentritt-fact-row strong {
+        font-size: 16px;
+    }
+
+    .blumentritt-fact-row small {
+        font-size: 7px;
+    }
+
+    .blumentritt-letter-layout {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .blumentritt-letter-date {
+        padding: 0;
+        text-align: left;
+    }
+
+    .blumentritt-letter-date span {
+        display: inline-block;
+        margin-right: 10px;
+        font-size: 36px;
+    }
+
+    .blumentritt-letter-paper,
+    .blumentritt-meeting-card {
+        padding: 30px 24px;
+    }
+
+    .blumentritt-scholarship-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blumentritt-books-paper,
+    .blumentritt-final-paper {
+        padding: 42px 28px;
+    }
+
+    .blumentritt-timeline::before {
+        left: 18px;
+    }
+
+    .blumentritt-timeline-entry {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 14px;
+        margin-bottom: 30px;
+    }
+
+    .blumentritt-timeline-date {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 0;
+        text-align: left;
+    }
+
+    .blumentritt-timeline-date span {
+        display: inline-block;
+        margin-right: 9px;
+        font-size: 25px;
+    }
+
+    .blumentritt-timeline-date small {
+        display: inline-block;
+    }
+
+    .blumentritt-timeline-dot {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        margin-top: 7px;
+    }
+
+    .blumentritt-timeline-card {
+        grid-column: 2;
+        grid-row: 2;
+        padding: 24px 20px;
+    }
+
+    .blumentritt-timeline-card h3 {
+        font-size: 24px;
+    }
+
+    .blumentritt-final-paper blockquote {
+        font-size: 17px;
+    }
+
+    .blumentritt-ending-section p {
+        text-align: left;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .blumentritt-hero h1 {
+        font-size: 58px;
+    }
+
+    .blumentritt-intro-content h2,
+    .blumentritt-heading h2,
+    .blumentritt-chapter-heading h2,
+    .blumentritt-books-paper h2,
+    .blumentritt-final-paper h2,
+    .blumentritt-ending-section h2 {
+        font-size: 38px;
+    }
+
+    .blumentritt-fact-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .blumentritt-letter-paper,
+    .blumentritt-meeting-card {
+        padding: 25px 20px;
+    }
+
+    .blumentritt-books-paper,
+    .blumentritt-final-paper {
+        padding: 38px 23px;
+    }
+
+    .blumentritt-final-paper blockquote {
+        font-size: 16px;
+    }
+}

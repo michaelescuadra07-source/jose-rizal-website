@@ -1,0 +1,1479 @@
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+:root {
+
+    --paper: #ead4a5;
+    --paper-light: #f5e7c1;
+    --paper-dark: #c19a60;
+
+    --brown: #332012;
+    --brown-light: #5d4025;
+
+    --gold: #c89a4b;
+    --gold-light: #e2bf79;
+
+    --cream: #fff5d8;
+
+    --ink: #292017;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    margin: 0;
+
+    background: var(--paper);
+
+    color: var(--ink);
+
+    font-family:
+        "Montserrat",
+        sans-serif;
+
+    overflow-x: hidden;
+}
+
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.rizal-navbar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    min-height: 76px;
+
+    z-index: 1000;
+
+    padding: 12px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(36,22,10,.97),
+            rgba(36,22,10,.82),
+            rgba(36,22,10,.97)
+        );
+
+    border-bottom:
+        1px solid
+        rgba(255,255,255,.08);
+
+    backdrop-filter:
+        blur(10px);
+}
+
+
+.rizal-signature {
+
+    width: 145px;
+
+    filter:
+        brightness(0)
+        invert(1);
+
+    opacity: .95;
+}
+
+
+.rizal-navbar .nav-link {
+
+    position: relative;
+
+    padding:
+        10px 11px !important;
+
+    color:
+        white !important;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    transition:
+        .3s ease;
+}
+
+
+.rizal-navbar .nav-link:hover,
+.rizal-navbar .nav-link.active {
+
+    color:
+        var(--gold-light) !important;
+}
+
+
+.rizal-navbar .nav-link.active::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 10px;
+    right: 10px;
+
+    bottom: 2px;
+
+    height: 2px;
+
+    background:
+        var(--gold-light);
+}
+
+
+.rizal-navbar .nav-link i {
+
+    margin-left: 4px;
+
+    font-size: 9px;
+}
+
+
+.rizal-navbar .navbar-toggler {
+
+    border:
+        1px solid
+        rgba(255,255,255,.4);
+}
+
+
+.rizal-navbar .navbar-toggler:focus {
+
+    box-shadow:
+        0 0 0 2px
+        rgba(226,191,121,.25);
+}
+
+
+.rizal-navbar .navbar-toggler-icon {
+
+    filter:
+        brightness(0)
+        invert(1);
+}
+
+
+/* =========================================================
+   WRITINGS DROPDOWN
+========================================================= */
+
+.writings-dropdown {
+
+    position: relative;
+}
+
+
+.writings-menu {
+
+    position: absolute;
+
+    top: calc(100% + 12px);
+
+    right: 0;
+
+    width: 350px;
+
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    padding: 10px;
+
+    visibility: hidden;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transform:
+        translateY(12px);
+
+    transition:
+        opacity .25s ease,
+        transform .25s ease,
+        visibility .25s ease;
+
+    background:
+        linear-gradient(
+            145deg,
+            #f7e8c2,
+            #ead09a
+        );
+
+    border:
+        1px solid
+        rgba(193,154,96,.7);
+
+    box-shadow:
+        0 25px 55px
+        rgba(30,17,7,.38);
+
+    z-index: 2000;
+}
+
+
+.writings-dropdown:hover .writings-menu {
+
+    visibility: visible;
+
+    opacity: 1;
+
+    pointer-events: auto;
+
+    transform:
+        translateY(0);
+}
+
+
+.writings-menu::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -7px;
+
+    right: 25px;
+
+    width: 14px;
+
+    height: 14px;
+
+    background:
+        #f7e8c2;
+
+    border-left:
+        1px solid
+        rgba(193,154,96,.7);
+
+    border-top:
+        1px solid
+        rgba(193,154,96,.7);
+
+    transform:
+        rotate(45deg);
+}
+
+
+.writings-menu-header {
+
+    padding:
+        15px 15px 18px;
+
+    border-bottom:
+        1px solid
+        rgba(95,59,22,.18);
+}
+
+
+.writings-menu-header span {
+
+    display: block;
+
+    color:
+        var(--gold);
+
+    font-size: 8px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+}
+
+
+.writings-menu-header strong {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color:
+        var(--brown);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 27px;
+
+    font-weight: 600;
+}
+
+
+.writing-item {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        32px 1fr 20px;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding:
+        13px 12px;
+
+    color:
+        var(--brown);
+
+    text-decoration: none;
+
+    border-bottom:
+        1px solid
+        rgba(95,59,22,.12);
+
+    transition:
+        .25s ease;
+}
+
+
+.writing-item:last-child {
+
+    border-bottom: 0;
+}
+
+
+.writing-item:hover {
+
+    padding-left:
+        18px;
+
+    color:
+        var(--cream);
+
+    background:
+        var(--brown);
+}
+
+
+.writing-number {
+
+    color:
+        var(--gold);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 13px;
+
+    font-style: italic;
+}
+
+
+.writing-item > div strong {
+
+    display: block;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: .5px;
+}
+
+
+.writing-item > div small {
+
+    display: block;
+
+    margin-top: 3px;
+
+    color:
+        #80603a;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 10px;
+
+    line-height: 1.3;
+}
+
+
+.writing-item:hover > div small {
+
+    color:
+        rgba(255,245,216,.7);
+}
+
+
+.writing-item > i {
+
+    color:
+        var(--gold);
+
+    font-size: 13px;
+
+    transition:
+        .25s ease;
+}
+
+
+.writing-item:hover > i {
+
+    color:
+        var(--gold-light);
+
+    transform:
+        translateX(4px);
+}
+
+
+.writing-active {
+
+    background:
+        rgba(200,154,75,.15);
+
+    border-left:
+        3px solid
+        var(--gold);
+}
+
+
+
+/* =========================================================
+   MOBILE NAV BUTTON
+========================================================= */
+
+.rizal-navbar .navbar-toggler {
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.45);
+
+    padding: 7px 9px;
+
+    box-shadow: none;
+}
+
+
+.rizal-navbar .navbar-toggler:focus {
+
+    box-shadow:
+        0 0 0 2px
+        rgba(233, 189, 99, 0.35);
+}
+
+
+.rizal-navbar .navbar-toggler-icon {
+
+    filter: brightness(0) invert(1);
+}
+
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.rizal-hero {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 100vh;
+
+    min-height: 680px;
+
+    overflow: hidden;
+
+    background: #8e6236;
+}
+
+
+
+/* =========================================================
+   HOME BACKGROUND
+========================================================= */
+
+.hero-background {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    background-image:
+        url("../img/home-bg.png");
+
+    background-size: cover;
+
+    background-position: center center;
+
+    background-repeat: no-repeat;
+
+    transform:
+        scale(1.02);
+}
+
+
+
+/* =========================================================
+   DARK VIGNETTE
+========================================================= */
+
+.hero-vignette {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+
+    /*
+        Main soft vignette.
+    */
+
+    background:
+        radial-gradient(
+            ellipse at center,
+
+            rgba(0, 0, 0, 0) 28%,
+
+            rgba(40, 23, 8, 0.05) 45%,
+
+            rgba(35, 20, 7, 0.18) 65%,
+
+            rgba(20, 11, 4, 0.58) 100%
+        );
+}
+
+
+
+/* =========================================================
+   DARK SIDES
+   Especially useful for navigation visibility.
+========================================================= */
+
+.rizal-hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            90deg,
+
+            rgba(25, 14, 5, 0.48) 0%,
+
+            rgba(25, 14, 5, 0.24) 9%,
+
+            rgba(25, 14, 5, 0.05) 23%,
+
+            transparent 35%,
+
+            transparent 65%,
+
+            rgba(25, 14, 5, 0.05) 77%,
+
+            rgba(25, 14, 5, 0.24) 91%,
+
+            rgba(25, 14, 5, 0.48) 100%
+        );
+}
+
+
+
+/* =========================================================
+   RIZAL STATUE
+========================================================= */
+
+.hero-rizal {
+
+    position: absolute;
+
+    z-index: 5;
+
+    left: 50%;
+
+    bottom: -2%;
+
+    transform:
+        translateX(-50%);
+
+    width:
+        min(120vw, 990px);
+
+    height: auto;
+
+    max-height: 350vh;
+
+    object-fit: contain;
+
+    object-position:
+        center bottom;
+
+    /*
+        Soft shadow separates Rizal
+        from the parchment.
+    */
+
+    filter:
+        drop-shadow(
+            0 16px 15px
+            rgba(30, 17, 6, 0.25)
+        );
+}
+
+
+
+/* =========================================================
+   CURVED TITLE
+========================================================= */
+
+.arch-title {
+
+    position: absolute;
+
+    top: 5%;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    width:
+        min(96vw, 1250px);
+
+    height: 360px;
+
+    z-index: 4;
+
+    pointer-events: none;
+}
+
+
+.arch-title svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow: visible;
+}
+
+
+.arch-title text {
+
+    fill: #ffffff;
+
+    font-family:
+        "Montserrat",
+        sans-serif;
+
+    font-size: 72px;
+
+    font-weight: 900;
+
+    letter-spacing: 5px;
+
+    /*
+        Text remains readable
+        without looking too heavy.
+    */
+
+    paint-order: stroke fill;
+
+    stroke:
+        rgba(75, 43, 16, 0.10);
+
+    stroke-width: 2px;
+
+    filter:
+        drop-shadow(
+            2px 4px 4px
+            rgba(55, 28, 8, 0.35)
+        );
+}
+
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 100%;
+
+    z-index: 10;
+}
+
+
+
+/* =========================================================
+   QUOTES
+========================================================= */
+
+.hero-quote {
+
+    position: absolute;
+
+    color: #ffffff;
+
+    font-family:
+        "Special Elite",
+        Georgia,
+        serif;
+
+    text-shadow:
+        1px 2px 5px
+        rgba(0, 0, 0, 0.75);
+}
+
+
+.quote-left {
+
+    left: 4.8%;
+
+    bottom: 12%;
+
+    width: 295px;
+}
+
+
+.quote-right {
+
+    right: 7%;
+
+    top: 47%;
+
+    width: 280px;
+}
+
+
+
+/* =========================================================
+   QUOTE HEADING
+========================================================= */
+
+.quote-heading {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #f0c779;
+
+    font-size: 14px;
+
+    font-style: italic;
+
+    letter-spacing: 0.5px;
+}
+
+
+
+/* =========================================================
+   QUOTE BODY
+========================================================= */
+
+.hero-quote p {
+
+    margin: 0 0 10px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.quote-date {
+
+    color: #edc16d;
+
+    font-size: 13px;
+
+    font-style: italic;
+}
+
+
+
+/* =========================================================
+   EQUALITY TEXT
+========================================================= */
+
+.equality-text {
+
+    position: absolute;
+
+    right: 6.8%;
+
+    bottom: 12%;
+
+    color: #edc16d;
+
+    font-family:
+        "Special Elite",
+        Georgia,
+        serif;
+
+    font-size: 13px;
+
+    font-style: italic;
+
+    letter-spacing: 0.5px;
+
+    text-shadow:
+        1px 2px 5px
+        rgba(0, 0, 0, 0.75);
+}
+
+
+
+/* =========================================================
+   SCROLL INDICATOR
+========================================================= */
+
+.scroll-indicator {
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 16px;
+
+    transform:
+        translateX(-50%);
+
+    color: #ffffff;
+
+    font-size: 23px;
+
+    text-decoration: none;
+
+    z-index: 20;
+
+    opacity: 0.85;
+
+    text-shadow:
+        0 2px 6px
+        rgba(0, 0, 0, 0.8);
+
+    animation:
+        scrollBounce 2s ease-in-out infinite;
+}
+
+
+.scroll-indicator:hover {
+
+    color: #e9bd63;
+
+    opacity: 1;
+}
+
+
+@keyframes scrollBounce {
+
+    0%,
+    100% {
+
+        transform:
+            translate(-50%, 0);
+    }
+
+    50% {
+
+        transform:
+            translate(-50%, -8px);
+    }
+}
+
+
+
+/* =========================================================
+   ABOUT RIZAL
+========================================================= */
+
+.about-rizal {
+
+    position: relative;
+
+    padding:
+        100px 0;
+
+    background:
+        #21150c;
+
+    color: #ffffff;
+}
+
+
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.section-label {
+
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: #dcae5c;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+
+
+/* =========================================================
+   ABOUT TITLE
+========================================================= */
+
+.about-rizal h2 {
+
+    margin-bottom: 15px;
+
+    color: #ffffff;
+
+    font-family:
+        "Montserrat",
+        sans-serif;
+
+    font-size:
+        clamp(35px, 5vw, 60px);
+
+    font-weight: 800;
+}
+
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.section-divider {
+
+    width: 80px;
+
+    height: 3px;
+
+    margin:
+        20px auto 25px;
+
+    background: #dcae5c;
+}
+
+
+
+/* =========================================================
+   ABOUT INTRO
+========================================================= */
+
+.about-intro {
+
+    max-width: 800px;
+
+    margin:
+        0 auto;
+
+    color:
+        rgba(255, 255, 255, 0.76);
+
+    font-family:
+        "Special Elite",
+        Georgia,
+        serif;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+
+/* =========================================================
+   RIZAL CARDS
+========================================================= */
+
+.rizal-card {
+
+    height: 100%;
+
+    padding: 35px 28px;
+
+    background:
+        rgba(255, 255, 255, 0.045);
+
+    border:
+        1px solid
+        rgba(220, 174, 92, 0.22);
+
+    border-radius: 3px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease;
+}
+
+
+.rizal-card:hover {
+
+    transform:
+        translateY(-7px);
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    border-color:
+        rgba(220, 174, 92, 0.55);
+}
+
+
+
+/* =========================================================
+   CARD ICON
+========================================================= */
+
+.card-icon {
+
+    margin-bottom: 20px;
+
+    color: #dcae5c;
+
+    font-size: 30px;
+}
+
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.rizal-card h3 {
+
+    margin-bottom: 15px;
+
+    color: #ffffff;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+
+
+/* =========================================================
+   CARD TEXT
+========================================================= */
+
+.rizal-card p {
+
+    margin: 0;
+
+    color:
+        rgba(255, 255, 255, 0.68);
+
+    font-family:
+        "Special Elite",
+        Georgia,
+        serif;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991px) {
+
+
+    /* Navigation */
+
+    .rizal-navbar {
+
+        min-height: 70px;
+
+        background:
+            rgba(28, 16, 6, 0.78);
+    }
+
+
+    .rizal-navbar .navbar-nav {
+
+        padding:
+            15px 0;
+
+        text-align: center;
+    }
+
+
+    .rizal-navbar .nav-link {
+
+        padding:
+            9px !important;
+    }
+
+
+    /* Hero */
+
+    .rizal-hero {
+
+        min-height: 650px;
+    }
+
+
+    .hero-rizal {
+
+        width:
+            min(54vw, 500px);
+
+        bottom: 0;
+    }
+
+
+    /* Title */
+
+    .arch-title {
+
+        top: 7%;
+
+        width: 100%;
+
+        height: 300px;
+    }
+
+
+    .arch-title text {
+
+        font-size: 58px;
+
+        letter-spacing: 4px;
+    }
+
+
+    /* Quotes */
+
+    .quote-left {
+
+        left: 3%;
+
+        bottom: 10%;
+
+        width: 230px;
+    }
+
+
+    .quote-right {
+
+        right: 3%;
+
+        top: 52%;
+
+        width: 230px;
+    }
+
+
+    .hero-quote p {
+
+        font-size: 11px;
+    }
+
+
+    .quote-heading {
+
+        font-size: 12px;
+    }
+
+
+    .quote-date {
+
+        font-size: 11px;
+    }
+
+
+    .equality-text {
+
+        right: 4%;
+
+        bottom: 7%;
+
+        font-size: 11px;
+    }
+
+}
+
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+
+    .rizal-hero {
+
+        height: 760px;
+
+        min-height: 760px;
+    }
+
+
+    /* Logo */
+
+    .rizal-logo {
+
+        font-size: 27px;
+    }
+
+
+    /* Background */
+
+    .hero-background {
+
+        background-position:
+            center center;
+    }
+
+
+    /* Rizal */
+
+    .hero-rizal {
+
+        width: 75vw;
+
+        max-height: 58vh;
+
+        bottom: 6%;
+    }
+
+
+    /* Title */
+
+    .arch-title {
+
+        top: 14%;
+
+        height: 210px;
+    }
+
+
+    .arch-title text {
+
+        font-size: 40px;
+
+        letter-spacing: 2px;
+    }
+
+
+    /* Left quote */
+
+    .quote-left {
+
+        left: 4%;
+
+        bottom: 12%;
+
+        width: 40%;
+    }
+
+
+    /* Right quote */
+
+    .quote-right {
+
+        right: 4%;
+
+        top: 57%;
+
+        width: 38%;
+    }
+
+
+    .hero-quote p {
+
+        font-size: 8.5px;
+
+        line-height: 1.4;
+    }
+
+
+    .quote-heading {
+
+        margin-bottom: 7px;
+
+        font-size: 9px;
+    }
+
+
+    .quote-date {
+
+        font-size: 9px;
+    }
+
+
+    .equality-text {
+
+        right: 5%;
+
+        bottom: 7%;
+
+        font-size: 8px;
+    }
+
+
+    /* About */
+
+    .about-rizal {
+
+        padding:
+            75px 20px;
+    }
+
+
+    .about-intro {
+
+        font-size: 14px;
+    }
+
+
+}
+
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+
+    .rizal-hero {
+
+        height: 720px;
+
+        min-height: 720px;
+    }
+
+
+    .hero-rizal {
+
+        width: 82vw;
+
+        bottom: 7%;
+    }
+
+
+    .arch-title {
+
+        top: 16%;
+
+        height: 175px;
+    }
+
+
+    .arch-title text {
+
+        font-size: 31px;
+
+        letter-spacing: 1px;
+    }
+
+
+    .quote-left {
+
+        bottom: 13%;
+    }
+
+
+    .quote-right {
+
+        top: 58%;
+    }
+
+
+    .hero-quote p {
+
+        font-size: 7.5px;
+
+        line-height: 1.35;
+    }
+
+
+    .quote-heading {
+
+        font-size: 8px;
+    }
+
+
+    .quote-date {
+
+        font-size: 8px;
+    }
+
+
+    .equality-text {
+
+        font-size: 7.5px;
+    }
+
+
+    .rizal-navbar .nav-link {
+
+        font-size: 10px;
+    }
+
+}

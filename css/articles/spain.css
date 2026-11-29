@@ -1,0 +1,949 @@
+
+/* =========================================================
+   RIZAL IN SPAIN
+   Page stylesheet — uses the site's Rizal / travels palette
+========================================================= */
+
+:root {
+    --spain-paper: #ead4a5;
+    --spain-paper-light: #f4e5bd;
+    --spain-paper-dark: #b7894d;
+    --spain-brown: #332012;
+    --spain-brown-soft: #5b3b21;
+    --spain-gold: #c99a4b;
+    --spain-gold-light: #e1bd72;
+    --spain-cream: #f7edcf;
+    --spain-ink: #292018;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--spain-paper-light);
+    color: var(--spain-ink);
+    font-family: "Montserrat", sans-serif;
+}
+
+/* NAVBAR */
+
+.spain-navbar {
+    position: relative;
+    z-index: 20;
+    background: #2c1b10;
+    border-bottom: 1px solid rgba(225, 189, 114, .25);
+}
+
+.spain-navbar .navbar-brand {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.spain-navbar .rizal-signature {
+    display: block;
+    width: 155px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.spain-navbar .nav-link {
+    padding: 14px 15px !important;
+    color: rgba(247, 237, 207, .82) !important;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color .25s ease;
+}
+
+.spain-navbar .nav-link:hover,
+.spain-navbar .nav-link.active {
+    color: var(--spain-gold-light) !important;
+}
+
+.spain-navbar .navbar-toggler {
+    border-color: rgba(225, 189, 114, .5);
+}
+
+.spain-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 .15rem rgba(225, 189, 114, .25);
+}
+
+.spain-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+/* HERO */
+
+.spain-hero {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 120px 20px 105px;
+    isolation: isolate;
+
+    background:
+        radial-gradient(circle at 18% 20%, rgba(255, 245, 211, .72), transparent 31%),
+        radial-gradient(circle at 82% 76%, rgba(68, 36, 12, .28), transparent 39%),
+        linear-gradient(130deg, #e8ce98 0%, #c69a5c 52%, #936638 100%);
+}
+
+.spain-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: .3;
+
+    background: repeating-linear-gradient(
+        0deg,
+        transparent 0,
+        transparent 4px,
+        rgba(62, 38, 16, .09) 5px
+    );
+}
+
+.spain-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: radial-gradient(
+        ellipse at center,
+        transparent 15%,
+        rgba(42, 23, 8, .08) 60%,
+        rgba(35, 19, 7, .4) 100%
+    );
+}
+
+.spain-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.spain-hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.spain-eyebrow,
+.spain-section-label {
+    display: inline-block;
+    color: #8f642e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.spain-eyebrow {
+    color: #fff2ce;
+    letter-spacing: 4px;
+}
+
+.spain-hero h1 {
+    margin: 28px 0 22px;
+    color: #fff5dc;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(64px, 10vw, 118px);
+    font-weight: 600;
+    line-height: .9;
+    letter-spacing: -4px;
+    text-shadow: 0 8px 22px rgba(47, 25, 8, .28);
+}
+
+.spain-hero h1 em {
+    color: var(--spain-brown);
+    font-weight: 500;
+}
+
+.spain-hero h1 span {
+    display: block;
+    margin-top: 10px;
+}
+
+.spain-hero-rule {
+    width: 82px;
+    height: 2px;
+    margin: 34px auto 25px;
+    background: var(--spain-gold-light);
+}
+
+.spain-hero-content > p {
+    max-width: 690px;
+    margin: 0 auto 30px;
+    color: rgba(255, 247, 222, .96);
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    line-height: 1.85;
+}
+
+.spain-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff7df;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.spain-scroll-link:hover {
+    color: var(--spain-gold-light);
+    transform: translateY(3px);
+}
+
+.spain-hero-note {
+    position: absolute;
+    right: 28px;
+    bottom: 25px;
+    color: rgba(255, 245, 220, .7);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* COMMON CONTENT */
+
+.spain-intro {
+    padding: 105px 0;
+    background: var(--spain-paper-light);
+}
+
+.spain-intro-grid {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 60px;
+    max-width: 1080px;
+    margin: auto;
+}
+
+.spain-intro-number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    border-right: 1px solid rgba(98, 64, 26, .25);
+}
+
+.spain-intro-number span {
+    color: var(--spain-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 68px;
+    font-style: italic;
+    line-height: 1;
+}
+
+.spain-intro-number small {
+    margin-top: 15px;
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+.spain-intro-copy h2,
+.spain-legacy-section h2 {
+    margin: 12px 0 24px;
+    color: var(--spain-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 61px);
+    line-height: 1.1;
+}
+
+.spain-intro-copy h2 em,
+.spain-legacy-section h2 em {
+    color: var(--spain-brown-soft);
+    font-weight: 500;
+}
+
+.spain-intro-copy p,
+.spain-legacy-section p {
+    max-width: 800px;
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.95;
+}
+
+.spain-heading {
+    max-width: 850px;
+    margin: 0 auto 62px;
+}
+
+.spain-heading h2 {
+    margin: 12px 0 17px;
+    color: var(--spain-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5.5vw, 66px);
+    line-height: 1.08;
+}
+
+.spain-heading p {
+    max-width: 700px;
+    margin: 0;
+    color: #755938;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.spain-heading.centered {
+    text-align: center;
+}
+
+.spain-heading.centered p {
+    margin: 0 auto;
+}
+
+
+/* ROUTE */
+
+.spain-route-section {
+    padding: 105px 0;
+    background: #dfc18a;
+}
+
+.spain-route-card {
+    max-width: 1120px;
+    margin: auto;
+    padding: 38px 40px 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 55px 1fr 55px 1fr;
+    align-items: center;
+    gap: 10px;
+
+    background: rgba(250, 239, 207, .93);
+    border: 1px solid rgba(100, 65, 25, .24);
+    box-shadow: 0 16px 38px rgba(65, 38, 13, .12);
+}
+
+.spain-route-item {
+    text-align: center;
+}
+
+.spain-route-mark {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: var(--spain-gold);
+    color: var(--spain-cream);
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-style: italic;
+}
+
+.spain-route-item strong {
+    display: block;
+    color: var(--spain-brown);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.spain-route-item small {
+    display: block;
+    margin-top: 8px;
+    color: #80603a;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+}
+
+.spain-route-connector {
+    color: #a47a40;
+    text-align: center;
+    font-size: 22px;
+}
+
+.spain-route-caption {
+    grid-column: 1 / -1;
+    margin: 28px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(100, 65, 25, .2);
+    color: #80603a;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+}
+
+
+/* TIMELINES */
+
+.spain-period-section {
+    padding: 110px 0;
+    background: var(--spain-paper-light);
+}
+
+.spain-timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.spain-timeline::before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    bottom: 7px;
+    left: 126px;
+    width: 1px;
+    background: rgba(154, 111, 49, .45);
+}
+
+.spain-entry {
+    position: relative;
+    display: grid;
+    grid-template-columns: 105px 42px minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 42px;
+}
+
+.spain-entry:last-child {
+    margin-bottom: 0;
+}
+
+.spain-date {
+    padding-top: 22px;
+    text-align: right;
+}
+
+.spain-date span {
+    display: block;
+    color: var(--spain-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    font-style: italic;
+    line-height: 1.1;
+}
+
+.spain-date small {
+    display: block;
+    margin-top: 8px;
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.spain-dot {
+    position: relative;
+    z-index: 2;
+    width: 13px;
+    height: 13px;
+    margin: 31px auto 0;
+    border: 3px solid var(--spain-paper-light);
+    border-radius: 50%;
+    background: var(--spain-gold);
+    box-shadow: 0 0 0 1px var(--spain-gold);
+}
+
+.spain-entry-card {
+    padding: 32px 38px;
+    background: #ead4a5;
+    border: 1px solid rgba(100, 65, 25, .18);
+    box-shadow: 0 12px 30px rgba(65, 38, 13, .08);
+    transition: .3s ease;
+}
+
+.spain-entry-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 34px rgba(65, 38, 13, .13);
+}
+
+.spain-location {
+    color: #9a7136;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.spain-entry-card h3,
+.spain-final-card h3 {
+    margin: 12px 0 16px;
+    color: var(--spain-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    line-height: 1.2;
+}
+
+.spain-entry-card p,
+.spain-final-card p {
+    margin: 0 0 14px;
+    color: #6c5132;
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.spain-entry-card p:last-of-type {
+    margin-bottom: 0;
+}
+
+.spain-fact {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 23px;
+    padding: 15px 17px;
+    border: 1px solid rgba(96, 61, 23, .2);
+    background: rgba(196, 151, 78, .12);
+}
+
+.spain-fact > i {
+    flex: 0 0 auto;
+    color: var(--spain-gold);
+    font-size: 22px;
+}
+
+.spain-fact strong,
+.spain-fact span {
+    display: block;
+}
+
+.spain-fact strong {
+    color: var(--spain-brown);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.spain-fact span {
+    margin-top: 5px;
+    color: #765a38;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.spain-second-period {
+    background: #e5cf9f;
+}
+
+.spain-second-period .spain-dot {
+    border-color: #e5cf9f;
+}
+
+.spain-second-period .spain-timeline::before {
+    background: rgba(154, 111, 49, .42);
+}
+
+.spain-second-period .spain-entry-card {
+    background: #f0dfb8;
+}
+
+
+/* REFORM FEATURE */
+
+.spain-reform-section {
+    padding: 105px 0;
+    background: #342114;
+}
+
+.spain-reform-paper {
+    position: relative;
+    max-width: 970px;
+    margin: auto;
+    padding: 65px 70px;
+    background: #e9d2a0;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .25);
+}
+
+.spain-reform-paper::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(90, 55, 20, .25);
+    pointer-events: none;
+}
+
+.spain-reform-paper h2 {
+    position: relative;
+    max-width: 700px;
+    margin: 12px 0 23px;
+    color: var(--spain-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(40px, 5.5vw, 64px);
+    line-height: 1.08;
+}
+
+.spain-reform-paper h2 em {
+    color: var(--spain-brown-soft);
+    font-weight: 500;
+}
+
+.spain-reform-paper p {
+    position: relative;
+    max-width: 780px;
+    color: #6c5132;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.spain-reform-tags {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.spain-reform-tags span {
+    padding: 10px 13px;
+    border: 1px solid rgba(96, 61, 23, .3);
+    color: var(--spain-brown);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* FINAL PASSAGE */
+
+.spain-final-section {
+    padding: 105px 0;
+    background: #3a2517;
+}
+
+.spain-heading.light-heading h2 {
+    color: #f3e2b9;
+}
+
+.spain-heading.light-heading p {
+    color: rgba(244, 229, 189, .75);
+}
+
+.spain-heading.light-heading .spain-section-label {
+    color: var(--spain-gold-light);
+}
+
+.spain-final-card {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 35px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 42px;
+    background: #ead4a5;
+    border: 1px solid rgba(225, 189, 114, .35);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, .2);
+}
+
+.spain-final-date {
+    color: var(--spain-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 55px;
+    font-style: italic;
+    line-height: 1;
+    text-align: center;
+}
+
+.spain-final-date small {
+    display: block;
+    margin-top: 12px;
+    color: #80603a;
+    font-family: "Montserrat", sans-serif;
+    font-size: 8px;
+    font-style: normal;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.spain-final-note {
+    max-width: 780px;
+    margin: 28px auto 0;
+    color: rgba(244, 229, 189, .78);
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* LEGACY + FOOTER */
+
+.spain-legacy-section {
+    padding: 105px 0;
+    background: var(--spain-paper-light);
+    text-align: center;
+}
+
+.spain-legacy-section h2 {
+    margin-top: 15px;
+}
+
+.spain-legacy-section p {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.spain-back-section {
+    padding: 34px 0;
+    background: #2c1b10;
+    text-align: center;
+}
+
+.spain-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--spain-gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.spain-back-link:hover {
+    color: var(--spain-cream);
+    transform: translateX(-4px);
+}
+
+.spain-footer {
+    padding: 24px 0;
+    background: #21140c;
+    text-align: center;
+}
+
+.spain-footer p {
+    margin: 0 0 7px;
+    color: rgba(247, 237, 207, .55);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.spain-footer a {
+    color: rgba(225, 189, 114, .8);
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.spain-footer a:hover {
+    color: var(--spain-gold-light);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .spain-navbar .nav-link {
+        padding: 12px 10px !important;
+    }
+
+    .spain-route-card {
+        padding: 30px 22px 22px;
+        grid-template-columns: 1fr 35px 1fr 35px 1fr;
+    }
+
+    .spain-route-item strong {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .spain-route-item small {
+        font-size: 11px;
+    }
+
+    .spain-intro-grid {
+        grid-template-columns: 145px 1fr;
+        gap: 38px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .spain-hero {
+        min-height: 570px;
+        padding: 105px 18px 90px;
+    }
+
+    .spain-hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .spain-eyebrow {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .spain-hero-content > p {
+        font-size: 16px;
+    }
+
+    .spain-hero-note {
+        right: 0;
+        left: 0;
+        text-align: center;
+        font-size: 7px;
+    }
+
+    .spain-intro,
+    .spain-route-section,
+    .spain-period-section,
+    .spain-reform-section,
+    .spain-final-section,
+    .spain-legacy-section {
+        padding: 75px 0;
+    }
+
+    .spain-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .spain-intro-number {
+        align-items: flex-start;
+        padding: 0 0 18px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(98, 64, 26, .25);
+    }
+
+    .spain-intro-number span {
+        font-size: 52px;
+    }
+
+    .spain-heading {
+        margin-bottom: 42px;
+    }
+
+    .spain-route-card {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 28px 18px 20px;
+    }
+
+    .spain-route-connector {
+        transform: rotate(90deg);
+        font-size: 18px;
+    }
+
+    .spain-route-item {
+        width: 100%;
+    }
+
+    .spain-route-caption {
+        margin-top: 10px;
+    }
+
+    .spain-timeline::before {
+        left: 18px;
+    }
+
+    .spain-entry {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 14px;
+        margin-bottom: 30px;
+    }
+
+    .spain-date {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 0;
+        text-align: left;
+    }
+
+    .spain-date span {
+        display: inline-block;
+        margin-right: 9px;
+        font-size: 25px;
+    }
+
+    .spain-date small {
+        display: inline-block;
+    }
+
+    .spain-dot {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        margin-top: 7px;
+    }
+
+    .spain-entry-card {
+        grid-column: 2;
+        grid-row: 2;
+        padding: 25px 22px;
+    }
+
+    .spain-entry-card h3 {
+        font-size: 25px;
+    }
+
+    .spain-entry-card p {
+        font-size: 14px;
+    }
+
+    .spain-reform-paper {
+        padding: 42px 30px;
+    }
+
+    .spain-final-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 24px;
+    }
+
+    .spain-final-date {
+        text-align: left;
+        font-size: 42px;
+    }
+
+    .spain-legacy-section p {
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .spain-navbar .rizal-signature {
+        width: 130px;
+    }
+
+    .spain-hero h1 {
+        font-size: 62px;
+    }
+
+    .spain-route-section .spain-heading h2,
+    .spain-heading h2 {
+        font-size: 39px;
+    }
+
+    .spain-entry-card {
+        padding: 22px 18px;
+    }
+
+    .spain-fact {
+        align-items: flex-start;
+        padding: 13px;
+    }
+
+    .spain-fact span {
+        font-size: 12px;
+    }
+
+    .spain-reform-paper {
+        padding: 38px 24px;
+    }
+}

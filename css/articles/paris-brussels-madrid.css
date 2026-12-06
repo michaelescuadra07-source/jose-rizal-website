@@ -1,0 +1,1180 @@
+
+/* =========================================================
+   PARIS, BRUSSELS & MADRID
+   BASED ON THE RIZAL IN GERMANY TEMPLATE
+========================================================= */
+
+:root {
+    --paris-paper: #ead4a5;
+    --paris-paper-light: #f4e5bd;
+    --paris-paper-dark: #b7894d;
+    --paris-brown: #332012;
+    --paris-brown-soft: #5b3b21;
+    --paris-gold: #c99a4b;
+    --paris-gold-light: #e1bd72;
+    --paris-cream: #f7edcf;
+    --paris-ink: #292018;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: var(--paris-paper-light);
+    color: var(--paris-ink);
+    font-family: "Montserrat", sans-serif;
+}
+
+section {
+    position: relative;
+}
+
+
+/* =========================================================
+   GENERAL SECTION HEADINGS
+========================================================= */
+
+.paris-section-label {
+    display: inline-block;
+    color: #8f642e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    line-height: 1.7;
+    text-transform: uppercase;
+}
+
+.paris-heading,
+.paris-chapter-heading {
+    max-width: 850px;
+    margin: 0 auto 62px;
+}
+
+.paris-heading h2,
+.paris-chapter-heading h2 {
+    margin: 12px 0 17px;
+    color: var(--paris-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5.5vw, 66px);
+    line-height: 1.08;
+}
+
+.paris-heading p,
+.paris-chapter-heading p {
+    max-width: 740px;
+    margin: 0;
+    color: #755938;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.paris-heading.centered {
+    text-align: center;
+}
+
+.paris-heading.centered p {
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.paris-navbar {
+    position: relative;
+    z-index: 20;
+    background: #2c1b10;
+    border-bottom: 1px solid rgba(225, 189, 114, .25);
+}
+
+.paris-navbar .navbar-brand {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.paris-navbar .rizal-signature {
+    display: block;
+    width: 155px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.paris-navbar .nav-link {
+    padding: 14px 15px !important;
+    color: rgba(247, 237, 207, .82) !important;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color .25s ease;
+}
+
+.paris-navbar .nav-link:hover,
+.paris-navbar .nav-link.active {
+    color: var(--paris-gold-light) !important;
+}
+
+.paris-navbar .navbar-toggler {
+    border-color: rgba(225, 189, 114, .5);
+}
+
+.paris-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 .15rem rgba(225, 189, 114, .25);
+}
+
+.paris-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.paris-hero {
+    position: relative;
+    min-height: 660px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 125px 20px 105px;
+
+    background:
+        radial-gradient(
+            circle at 18% 20%,
+            rgba(255, 245, 211, .72),
+            transparent 31%
+        ),
+        radial-gradient(
+            circle at 82% 76%,
+            rgba(68, 36, 12, .28),
+            transparent 39%
+        ),
+        linear-gradient(
+            130deg,
+            #e8ce98 0%,
+            #c69a5c 52%,
+            #936638 100%
+        );
+}
+
+.paris-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: .3;
+
+    background: repeating-linear-gradient(
+        0deg,
+        transparent 0,
+        transparent 4px,
+        rgba(62, 38, 16, .09) 5px
+    );
+}
+
+.paris-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: radial-gradient(
+        ellipse at center,
+        transparent 15%,
+        rgba(42, 23, 8, .08) 60%,
+        rgba(35, 19, 7, .4) 100%
+    );
+}
+
+.paris-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.paris-hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.paris-eyebrow {
+    display: inline-block;
+    color: #fff2ce;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.paris-hero h1 {
+    margin: 28px 0 22px;
+    color: #fff5dc;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(62px, 8vw, 100px);
+    font-weight: 600;
+    line-height: .95;
+    letter-spacing: -4px;
+    text-shadow: 0 8px 22px rgba(47, 25, 8, .28);
+}
+
+.paris-hero h1 em {
+    display: block;
+    color: var(--paris-brown);
+    font-weight: 500;
+}
+
+.paris-hero-divider {
+    width: 82px;
+    height: 2px;
+    margin: 34px auto 25px;
+    background: var(--paris-gold-light);
+}
+
+.paris-hero-content > p {
+    max-width: 730px;
+    margin: 0 auto 30px;
+    color: rgba(255, 247, 222, .96);
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    line-height: 1.85;
+}
+
+.paris-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff7df;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.paris-scroll-link:hover {
+    color: var(--paris-gold-light);
+    transform: translateY(3px);
+}
+
+.paris-hero-note {
+    position: absolute;
+    right: 28px;
+    bottom: 25px;
+    color: rgba(255, 245, 220, .7);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   INTRODUCTION — SAME AS GERMANY
+========================================================= */
+
+.paris-intro {
+    padding: 105px 0;
+    background: var(--paris-paper-light);
+}
+
+.paris-intro-grid {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 60px;
+    max-width: 1080px;
+    margin: auto;
+}
+
+.paris-intro-number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    border-right: 1px solid rgba(98, 64, 26, .25);
+}
+
+.paris-intro-number span {
+    color: var(--paris-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 68px;
+    font-style: italic;
+    line-height: 1;
+}
+
+.paris-intro-number small {
+    margin-top: 15px;
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+.paris-intro-content h2 {
+    margin: 12px 0 24px;
+    color: var(--paris-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 61px);
+    line-height: 1.1;
+}
+
+.paris-intro-content h2 em {
+    color: var(--paris-brown-soft);
+    font-weight: 500;
+}
+
+.paris-intro-content p {
+    max-width: 820px;
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.95;
+}
+
+
+/* =========================================================
+   ROUTE
+========================================================= */
+
+.paris-route-section {
+    padding: 105px 0;
+    background: #dfc18a;
+}
+
+.paris-route-card {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) 32px
+        minmax(0, 1fr) 32px
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 15px 5px;
+
+    max-width: 1050px;
+    margin: auto;
+    padding: 38px 28px 25px;
+
+    background: rgba(250, 239, 207, .93);
+    border: 1px solid rgba(100, 65, 25, .24);
+    box-shadow: 0 16px 38px rgba(65, 38, 13, .12);
+}
+
+.paris-route-stop {
+    min-width: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.paris-route-icon {
+    display: grid;
+    place-items: center;
+
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 14px;
+
+    border-radius: 50%;
+    background: #b98c4d;
+    color: var(--paris-cream);
+    font-size: 19px;
+}
+
+.paris-route-highlight .paris-route-icon {
+    background: var(--paris-brown);
+    box-shadow: 0 0 0 5px rgba(201, 154, 75, .2);
+}
+
+.paris-route-stop strong {
+    display: block;
+    color: var(--paris-brown);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.paris-route-stop small {
+    display: block;
+    margin-top: 7px;
+    color: #80603a;
+    font-family: "Playfair Display", serif;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.paris-route-line {
+    display: grid;
+    place-items: center;
+    color: #a47a40;
+    font-size: 19px;
+}
+
+.paris-route-caption {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 17px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(100, 65, 25, .2);
+    color: #80603a;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+/* =========================================================
+   CHAPTER BACKGROUNDS
+========================================================= */
+
+.paris-chapter-section,
+.paris-brussels-section,
+.paris-madrid-section {
+    padding: 110px 0;
+}
+
+.paris-chapter-section,
+.paris-madrid-section {
+    background: var(--paris-paper-light);
+}
+
+.paris-brussels-section {
+    background: #e5cf9f;
+}
+
+
+/* =========================================================
+   VERTICAL TIMELINE
+========================================================= */
+
+.paris-timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.paris-timeline::before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    bottom: 7px;
+    left: 126px;
+    width: 1px;
+    background: rgba(154, 111, 49, .45);
+}
+
+.paris-entry {
+    position: relative;
+    display: grid;
+    grid-template-columns: 105px 42px minmax(0, 1fr);
+    gap: 20px;
+    margin-bottom: 42px;
+}
+
+.paris-entry:last-child {
+    margin-bottom: 0;
+}
+
+.paris-date {
+    padding-top: 22px;
+    text-align: right;
+}
+
+.paris-date span {
+    display: block;
+    color: var(--paris-gold);
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    font-style: italic;
+    line-height: 1.1;
+}
+
+.paris-date small {
+    display: block;
+    margin-top: 8px;
+    color: #80603a;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.paris-dot {
+    position: relative;
+    z-index: 2;
+
+    width: 13px;
+    height: 13px;
+    margin: 31px auto 0;
+
+    border: 3px solid var(--paris-paper-light);
+    border-radius: 50%;
+    background: var(--paris-gold);
+    box-shadow: 0 0 0 1px var(--paris-gold);
+}
+
+.paris-entry-card {
+    padding: 32px 38px;
+
+    background: #ead4a5;
+    border: 1px solid rgba(100, 65, 25, .18);
+
+    box-shadow: 0 12px 30px rgba(65, 38, 13, .08);
+
+    transition: .3s ease;
+}
+
+.paris-entry-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 34px rgba(65, 38, 13, .13);
+}
+
+.paris-location {
+    color: #9a7136;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.paris-entry-card h3 {
+    margin: 12px 0 16px;
+    color: var(--paris-brown);
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    line-height: 1.2;
+}
+
+.paris-entry-card p {
+    margin: 0 0 14px;
+    color: #6c5132;
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.paris-entry-card p:last-of-type {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   HISTORICAL RECORD
+========================================================= */
+
+.paris-record {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-top: 23px;
+    padding: 15px 17px;
+
+    border: 1px solid rgba(96, 61, 23, .2);
+    background: rgba(196, 151, 78, .12);
+}
+
+.paris-record > i {
+    flex: 0 0 auto;
+    color: var(--paris-gold);
+    font-size: 22px;
+}
+
+.paris-record strong,
+.paris-record span {
+    display: block;
+}
+
+.paris-record strong {
+    color: var(--paris-brown);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.paris-record span {
+    margin-top: 5px;
+    color: #765a38;
+    font-family: "Playfair Display", serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   IMAGE FEATURES
+========================================================= */
+
+.paris-image-feature {
+    position: relative;
+    min-height: 390px;
+    margin-top: 75px;
+    overflow: hidden;
+
+    border: 8px solid rgba(247, 237, 207, .85);
+    background: #b98b52;
+
+    box-shadow: 0 15px 35px rgba(51, 32, 18, .16);
+}
+
+.paris-image-feature img {
+    display: block;
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    object-position: center 48%;
+    filter: sepia(14%) contrast(.96);
+    transition: transform .6s ease;
+}
+
+.paris-image-feature:hover img {
+    transform: scale(1.035);
+}
+
+.paris-image-caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 24px 30px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(35, 22, 12, .93) 28%
+    );
+}
+
+.paris-image-caption span {
+    color: var(--paris-gold-light);
+    font-family: "Special Elite", cursive;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.paris-image-caption p {
+    max-width: 750px;
+    margin: 8px 0 0;
+    color: var(--paris-cream);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.paris-brussels-image img {
+    object-position: center 45%;
+}
+
+.paris-madrid-image img {
+    object-position: center 50%;
+}
+
+
+/* =========================================================
+   TRANSITION PAPER
+========================================================= */
+
+.paris-transition-section {
+    padding: 105px 0;
+    background: #342114;
+}
+
+.paris-transition-paper {
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+    padding: 65px 70px;
+
+    background: #e9d2a0;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .25);
+}
+
+.paris-transition-paper::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(90, 55, 20, .25);
+    pointer-events: none;
+}
+
+.paris-transition-paper .paris-section-label {
+    position: relative;
+}
+
+.paris-transition-paper h2 {
+    position: relative;
+    margin: 13px 0 24px;
+    color: var(--paris-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(40px, 5vw, 60px);
+    line-height: 1.1;
+}
+
+.paris-transition-paper > p {
+    position: relative;
+    max-width: 800px;
+    color: #6c5132;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.paris-transition-route {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 40px 1fr;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 32px;
+    padding: 23px 20px;
+
+    background: rgba(196, 151, 78, .12);
+    border: 1px solid rgba(96, 61, 23, .22);
+}
+
+.paris-transition-route div {
+    text-align: center;
+}
+
+.paris-transition-route strong {
+    display: block;
+    color: var(--paris-brown);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.paris-transition-route small {
+    display: block;
+    margin-top: 7px;
+    color: #80603a;
+    font-family: "Playfair Display", serif;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.paris-transition-route > i {
+    color: var(--paris-gold);
+    font-size: 20px;
+    text-align: center;
+}
+
+
+/* =========================================================
+   ENDING
+========================================================= */
+
+.paris-ending-section {
+    padding: 105px 0;
+    background: var(--paris-paper-light);
+    text-align: center;
+}
+
+.paris-ending-section h2 {
+    margin: 15px auto 35px;
+    color: var(--paris-brown);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 61px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.paris-ending-section h2 em {
+    color: var(--paris-brown-soft);
+    font-weight: 400;
+}
+
+.paris-ending-section p {
+    max-width: 870px;
+    margin: 0 auto 17px;
+    color: #6f5435;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    line-height: 1.95;
+    text-align: left;
+}
+
+
+/* =========================================================
+   BACK TO TRAVELS
+========================================================= */
+
+.paris-back-section {
+    padding: 34px 0;
+    background: #2c1b10;
+    text-align: center;
+}
+
+.paris-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--paris-gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+
+    transition: .25s ease;
+}
+
+.paris-back-link:hover {
+    color: var(--paris-cream);
+    transform: translateX(-4px);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.paris-footer {
+    padding: 24px 0;
+    background: #21140c;
+    text-align: center;
+}
+
+.paris-footer p {
+    margin: 0 0 7px;
+    color: rgba(247, 237, 207, .55);
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.paris-footer a {
+    color: rgba(225, 189, 114, .8);
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.paris-footer a:hover {
+    color: var(--paris-gold-light);
+}
+
+
+/* =========================================================
+   TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .paris-navbar .nav-link {
+        padding: 12px 10px !important;
+    }
+
+    .paris-intro-grid {
+        grid-template-columns: 145px minmax(0, 1fr);
+        gap: 38px;
+    }
+
+    .paris-route-card {
+        grid-template-columns:
+            minmax(0, 1fr) 22px
+            minmax(0, 1fr) 22px
+            minmax(0, 1fr);
+
+        column-gap: 3px;
+        padding: 30px 15px 22px;
+    }
+
+    .paris-route-stop strong {
+        font-size: 8px;
+        letter-spacing: .7px;
+    }
+
+    .paris-route-stop small {
+        font-size: 10px;
+    }
+
+    .paris-timeline::before {
+        left: 126px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .paris-navbar .rizal-signature {
+        width: 130px;
+    }
+
+    .paris-navbar .nav-link {
+        padding: 10px 0 !important;
+    }
+
+    .paris-hero {
+        min-height: 580px;
+        padding: 105px 18px 90px;
+    }
+
+    .paris-hero h1 {
+        font-size: clamp(52px, 12vw, 70px);
+        letter-spacing: -2px;
+    }
+
+    .paris-eyebrow {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .paris-hero-content > p {
+        font-size: 16px;
+    }
+
+    .paris-hero-note {
+        right: 0;
+        left: 0;
+        text-align: center;
+        font-size: 7px;
+    }
+
+    .paris-intro,
+    .paris-route-section,
+    .paris-chapter-section,
+    .paris-brussels-section,
+    .paris-madrid-section,
+    .paris-transition-section,
+    .paris-ending-section {
+        padding: 75px 0;
+    }
+
+    .paris-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .paris-intro-number {
+        align-items: flex-start;
+        padding: 0 0 18px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(98, 64, 26, .25);
+    }
+
+    .paris-intro-number span {
+        font-size: 52px;
+    }
+
+    .paris-heading,
+    .paris-chapter-heading {
+        margin-bottom: 42px;
+    }
+
+    .paris-route-card {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 28px 18px 20px;
+    }
+
+    .paris-route-stop {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        text-align: left;
+    }
+
+    .paris-route-icon {
+        flex: 0 0 50px;
+        margin: 0;
+    }
+
+    .paris-route-stop strong {
+        min-width: 110px;
+    }
+
+    .paris-route-stop small {
+        margin-top: 0;
+    }
+
+    .paris-route-line {
+        transform: rotate(90deg);
+        font-size: 18px;
+    }
+
+    .paris-route-caption {
+        grid-column: 1;
+        margin-top: 10px;
+    }
+
+    .paris-timeline::before {
+        left: 18px;
+    }
+
+    .paris-entry {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 14px;
+        margin-bottom: 30px;
+    }
+
+    .paris-date {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 0;
+        text-align: left;
+    }
+
+    .paris-date span {
+        display: inline-block;
+        margin-right: 9px;
+        font-size: 25px;
+    }
+
+    .paris-date small {
+        display: inline-block;
+    }
+
+    .paris-dot {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        margin-top: 7px;
+    }
+
+    .paris-entry-card {
+        grid-column: 2;
+        grid-row: 2;
+        padding: 25px 22px;
+    }
+
+    .paris-entry-card h3 {
+        font-size: 25px;
+    }
+
+    .paris-entry-card p {
+        font-size: 14px;
+    }
+
+    .paris-record {
+        align-items: flex-start;
+        padding: 13px;
+    }
+
+    .paris-record span {
+        font-size: 12px;
+    }
+
+    .paris-image-feature {
+        min-height: 300px;
+        margin-top: 50px;
+    }
+
+    .paris-image-feature img {
+        height: 340px;
+    }
+
+    .paris-image-caption {
+        padding: 35px 20px 20px;
+    }
+
+    .paris-transition-paper {
+        padding: 42px 30px;
+    }
+
+    .paris-transition-route {
+        gap: 10px;
+    }
+
+    .paris-ending-section h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .paris-navbar .rizal-signature {
+        width: 130px;
+    }
+
+    .paris-hero h1 {
+        font-size: 48px;
+    }
+
+    .paris-hero-content > p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .paris-intro-content h2 {
+        font-size: 38px;
+    }
+
+    .paris-heading h2,
+    .paris-chapter-heading h2 {
+        font-size: 34px;
+    }
+
+    .paris-entry {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .paris-timeline::before {
+        left: 18px;
+    }
+
+    .paris-entry-card {
+        padding: 22px 18px;
+    }
+
+    .paris-entry-card h3 {
+        font-size: 22px;
+    }
+
+    .paris-entry-card p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .paris-image-feature {
+        min-height: 250px;
+    }
+
+    .paris-image-feature img {
+        height: 285px;
+    }
+
+    .paris-transition-paper {
+        padding: 38px 24px;
+    }
+
+    .paris-transition-paper h2 {
+        font-size: 36px;
+    }
+
+    .paris-transition-route {
+        grid-template-columns: 1fr 25px 1fr;
+        gap: 5px;
+        padding: 20px 8px;
+    }
+
+    .paris-transition-route small {
+        font-size: 10px;
+    }
+
+    .paris-ending-section h2 {
+        font-size: 32px;
+    }
+
+    .paris-ending-section p {
+        font-size: 14px;
+    }
+
+}

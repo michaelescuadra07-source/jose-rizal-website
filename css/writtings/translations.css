@@ -1555,86 +1555,164 @@ button {
    CLOSING SECTION
 ========================================================= */
 
+
+/* =========================================
+   TRANSLATIONS & LANGUAGES HERO
+========================================= */
+
+/* =========================================
+   TRANSLATION CLOSING SECTION
+========================================= */
+
 .translation-closing {
     position: relative;
-
-    padding: 110px 0;
-
+    padding: 110px 25px;
+    overflow: hidden;
     text-align: center;
-
-    background:
-        linear-gradient(
-            rgba(37, 27, 20, 0.94),
-            rgba(37, 27, 20, 0.96)
-        );
+    background: var(--brown, #332012);
+    color: var(--cream, #f7edcf);
 }
 
-.translation-closing .translation-container {
-    max-width: 750px;
+/* SUBTLE DECORATIVE BORDER */
+
+.translation-closing::before {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border: 1px solid rgba(201, 154, 75, 0.18);
+    pointer-events: none;
 }
+
+/* CONTENT CONTAINER */
+
+.translation-container {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* SECTION LABEL */
+
+.translation-label {
+    display: block;
+    margin-bottom: 28px;
+    color: var(--gold-light, #e1bd72);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    line-height: 1.8;
+}
+
+/* HEADING */
 
 .translation-closing h2 {
-    color: var(--cream);
-
+    margin: 0 auto 28px;
+    color: var(--paper-light, #f4e5bd);
     font-family: 'Playfair Display', serif;
-
-    font-size: 48px;
+    font-size: clamp(42px, 6vw, 68px);
     font-weight: 500;
-
-    line-height: 1.35;
-
-    margin-bottom: 25px;
+    line-height: 1.15;
 }
 
 .translation-closing h2 em {
-    color: var(--gold-light);
+    display: inline-block;
+    margin-top: 5px;
+    color: var(--gold-light, #e1bd72);
+    font-weight: 400;
 }
+
+/* DESCRIPTION */
 
 .translation-closing p {
-    color: #c4b49d;
-
+    max-width: 680px;
+    margin: 0 auto 40px;
+    color: rgba(247, 237, 207, 0.78);
     font-family: 'Playfair Display', serif;
-
-    font-size: 15px;
-    font-style: italic;
-
+    font-size: 17px;
+    font-weight: 400;
     line-height: 2;
-
-    margin-bottom: 35px;
 }
+
+/* CLOSING LINK */
 
 .translation-closing-link {
     display: inline-flex;
     align-items: center;
-
+    justify-content: center;
     gap: 15px;
-
     padding: 15px 25px;
-
-    color: var(--gold-light);
-
-    border: 1px solid var(--gold);
-
-    font-size: 9px;
-    font-weight: 700;
-
-    letter-spacing: 1.5px;
-
-    transition: all 0.3s ease;
-}
-
-.translation-closing-link:hover {
-    color: var(--dark);
-
-    background: var(--gold-light);
+    border: 1px solid var(--gold, #c99a4b);
+    color: var(--gold-light, #e1bd72);
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: all 0.35s ease;
 }
 
 .translation-closing-link i {
-    transition: transform 0.3s ease;
+    font-size: 15px;
+    transition: transform 0.35s ease;
+}
+
+.translation-closing-link:hover {
+    color: var(--brown, #332012);
+    background: var(--gold-light, #e1bd72);
+    border-color: var(--gold-light, #e1bd72);
 }
 
 .translation-closing-link:hover i {
     transform: translateX(5px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .translation-closing {
+        padding: 85px 25px;
+    }
+
+    .translation-closing h2 {
+        font-size: 48px;
+    }
+
+    .translation-closing p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .translation-label {
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .translation-closing {
+        padding: 75px 22px;
+    }
+
+    .translation-closing::before {
+        inset: 12px;
+    }
+
+    .translation-closing h2 {
+        font-size: 38px;
+    }
+
+    .translation-closing p {
+        font-size: 14px;
+    }
+
+    .translation-closing-link {
+        padding: 13px 17px;
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
 }
 
 
@@ -2495,4 +2573,208 @@ button {
         font-size: 36px;
     }
 }
+}
+
+
+/* =========================================
+   TRANSLATIONS & LANGUAGES HERO
+   MATCHING THE ART HERO DESIGN
+========================================= */
+
+.translation-hero {
+    min-height: 720px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 150px 30px 120px;
+    overflow: hidden;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(245, 231, 193, 0.92) 0%,
+            rgba(234, 212, 165, 0.88) 40%,
+            rgba(193, 154, 96, 0.65) 100%
+        ),
+        linear-gradient(135deg, #f5e7c1, #c19a60);
+}
+
+/* PAPER TEXTURE */
+
+.translation-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.3;
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(51, 32, 18, 0.035) 4px
+        );
+    pointer-events: none;
+}
+
+/* VINTAGE EDGE SHADING */
+
+.translation-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        ellipse at center,
+        transparent 35%,
+        rgba(51, 32, 18, 0.22) 100%
+    );
+    pointer-events: none;
+}
+
+/* INNER BORDER */
+
+.translation-hero-overlay {
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(93, 64, 37, 0.28);
+    pointer-events: none;
+}
+
+/* HERO CONTENT */
+
+.translation-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+/* EYEBROW */
+
+.translation-eyebrow {
+    display: block;
+    color: var(--brown-light);
+    margin-bottom: 25px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    line-height: 1.8;
+}
+
+/* MAIN TITLE */
+
+.translation-hero h1 {
+    margin: 0;
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 9vw, 112px);
+    font-weight: 500;
+    line-height: 0.98;
+    letter-spacing: -4px;
+}
+
+.translation-hero h1 em {
+    color: #8c6335;
+    font-weight: 400;
+}
+
+/* GOLD DIVIDER */
+
+.translation-hero-line {
+    width: 85px;
+    height: 2px;
+    margin: 35px auto 25px;
+    background: var(--gold);
+}
+
+/* DESCRIPTION */
+
+.translation-hero-content p {
+    max-width: 590px;
+    margin: 0 auto;
+    color: var(--brown-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+/* DATE */
+
+.translation-hero-date {
+    display: block;
+    margin-top: 35px;
+    color: var(--brown);
+    font-family: 'Special Elite', cursive;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+/* SCROLL INDICATOR */
+
+.translation-scroll {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    z-index: 2;
+    transform: translateX(-50%);
+    color: var(--brown-light);
+    font-family: 'Special Elite', cursive;
+    font-size: 9px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.translation-scroll i {
+    margin-left: 8px;
+    color: var(--gold);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .translation-hero {
+        min-height: 650px;
+        padding: 130px 25px 110px;
+    }
+
+    .translation-hero h1 {
+        font-size: clamp(55px, 10vw, 75px);
+        letter-spacing: -2px;
+    }
+
+    .translation-hero-content p {
+        font-size: 16px;
+    }
+
+    .translation-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (max-width: 480px) {
+    .translation-hero {
+        min-height: 600px;
+        padding: 110px 22px 100px;
+    }
+
+    .translation-hero h1 {
+        font-size: 48px;
+        line-height: 1.08;
+    }
+
+    .translation-hero-content p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .translation-hero-overlay {
+        inset: 12px;
+    }
+
+    .translation-hero-date {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
 }

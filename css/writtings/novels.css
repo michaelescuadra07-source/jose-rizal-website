@@ -3414,3 +3414,76 @@ body {
     }
 
 }
+
+
+/* =================================
+   ESSAY CLOSING SECTION
+================================= */
+
+.essay-closing {
+    position: relative;
+    padding: 100px 20px;
+    text-align: center;
+    background: var(--brown, #332012);
+    color: var(--cream, #f7edcf);
+    overflow: hidden;
+}
+
+.essay-closing .container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.essay-closing span:first-child {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--gold-light, #e1bd72);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.essay-closing h2 {
+    margin-bottom: 25px;
+    color: var(--paper-light, #f4e5bd);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.essay-closing p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: rgba(247, 237, 207, 0.8);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.essay-closing .closing-line {
+    width: 75px;
+    height: 1px;
+    margin: 35px auto 20px;
+    background: var(--gold, #c99a4b);
+}
+
+.essay-closing .closing-signature {
+    display: block;
+    color: var(--gold-light, #e1bd72);
+    font-family: 'Special Elite', cursive;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+    .essay-closing {
+        padding: 75px 20px;
+    }
+
+    .essay-closing p {
+        font-size: 13px;
+    }
+}

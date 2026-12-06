@@ -3414,3 +3414,175 @@ body {
     }
 
 }
+
+
+/* =========================================
+   ADDITIONAL POEMS & COMPOSITIONS
+========================================= */
+
+.additional-poems {
+    position: relative;
+    padding: 100px 0;
+    background: var(--paper-light, #f4e5bd);
+    color: var(--ink, #292018);
+}
+
+.additional-poems .container {
+    max-width: 1100px;
+}
+
+/* SECTION HEADING */
+
+.additional-poems .index-heading {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.additional-poems .index-heading > span {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--paper-dark, #b7894d);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.additional-poems .index-heading h2 {
+    margin-bottom: 20px;
+    color: var(--brown, #332012);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+}
+
+.additional-poems .index-heading p {
+    color: var(--brown-soft, #5b3b21);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* POEM LIST */
+
+.additional-poem-list {
+    border-top: 1px solid rgba(51, 32, 18, 0.25);
+}
+
+.additional-poem {
+    display: grid;
+    grid-template-columns: 65px 1fr auto;
+    align-items: center;
+    gap: 25px;
+    padding: 27px 15px;
+    border-bottom: 1px solid rgba(51, 32, 18, 0.20);
+    transition: background 0.3s ease, padding 0.3s ease;
+}
+
+.additional-poem:hover {
+    padding-left: 25px;
+    padding-right: 25px;
+    background: rgba(201, 154, 75, 0.10);
+}
+
+.additional-poem > span {
+    color: var(--paper-dark, #b7894d);
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+.additional-poem h3 {
+    margin: 0 0 8px;
+    color: var(--brown, #332012);
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.additional-poem p {
+    margin: 0;
+    color: var(--brown-soft, #5b3b21);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.additional-poem small {
+    color: var(--paper-dark, #a87937);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-align: right;
+}
+
+/* AUTHORSHIP NOTE */
+
+.additional-poems .themes-box {
+    position: relative;
+    margin-top: 55px;
+    padding: 30px 35px;
+    border-left: 3px solid var(--gold, #c99a4b);
+    background: rgba(51, 32, 18, 0.06);
+}
+
+.additional-poems .themes-box > span {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--paper-dark, #a87937);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.additional-poems .themes-box p {
+    margin: 0;
+    color: var(--brown-soft, #5b3b21);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .additional-poems {
+        padding: 75px 0;
+    }
+
+    .additional-poem {
+        grid-template-columns: 40px 1fr;
+        gap: 15px;
+        padding: 23px 5px;
+    }
+
+    .additional-poem > span {
+        font-size: 20px;
+    }
+
+    .additional-poem h3 {
+        font-size: 18px;
+    }
+
+    .additional-poem small {
+        grid-column: 2;
+        text-align: left;
+        margin-top: -5px;
+    }
+
+    .additional-poems .themes-box {
+        padding: 25px 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .additional-poems .index-heading h2 {
+        font-size: 30px;
+    }
+
+    .additional-poem p {
+        font-size: 12px;
+    }
+}

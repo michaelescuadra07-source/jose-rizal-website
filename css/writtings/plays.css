@@ -3594,3 +3594,115 @@ body {
     .play-section, .dramatic-section { padding: 75px 0; }
     .plays-index .index-grid, .dramatic-index .index-grid { grid-template-columns: 1fr; }
 }
+
+
+
+/* =========================================
+   EARLY LITERARY YEARS - CLOSING SECTION
+========================================= */
+
+.essay-closing {
+    position: relative;
+    padding: 100px 20px;
+    text-align: center;
+    background: var(--brown, #332012);
+    color: var(--cream, #f7edcf);
+    overflow: hidden;
+}
+
+.essay-closing .container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.essay-closing > .container > span {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--gold-light, #e1bd72);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.essay-closing h2 {
+    max-width: 780px;
+    margin: 0 auto 25px;
+    color: var(--paper-light, #f4e5bd);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.essay-closing h2 em {
+    display: block;
+    margin-top: 8px;
+    color: var(--gold-light, #e1bd72);
+    font-weight: 400;
+}
+
+.essay-closing p {
+    max-width: 680px;
+    margin: 0 auto 35px;
+    color: rgba(247, 237, 207, 0.8);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* RETURN BUTTON */
+
+.essay-closing .read-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 25px;
+    border: 1px solid var(--gold, #c99a4b);
+    color: var(--gold-light, #e1bd72);
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.essay-closing .read-button i {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+.essay-closing .read-button:hover {
+    color: var(--brown, #332012);
+    background: var(--gold-light, #e1bd72);
+    border-color: var(--gold-light, #e1bd72);
+}
+
+.essay-closing .read-button:hover i {
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+    .essay-closing {
+        padding: 75px 20px;
+    }
+
+    .essay-closing h2 {
+        font-size: 34px;
+    }
+
+    .essay-closing p {
+        font-size: 13px;
+    }
+
+    .essay-closing .read-button {
+        padding: 13px 18px;
+        font-size: 10px;
+    }
+}
